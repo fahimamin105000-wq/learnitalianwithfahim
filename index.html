@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Italian with Fahim</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <!-- App content will be injected here -->
+        <nav class="navbar">
+            <div class="logo">Learn Italian with Fahim 🇮🇹</div>
+            <div class="nav-links">
+                <button id="nav-home" class="nav-btn active">Home</button>
+                <button id="nav-study" class="nav-btn">Study Material</button>
+                <button id="nav-admin" class="nav-btn hidden">Admin</button>
+                <button id="nav-login" class="nav-btn">Login</button>
+            </div>
+        </nav>
+
+        <main id="main-content">
+            <!-- Dynamic Page Content -->
+        </main>
+
+        <footer class="footer">
+            <p>Created by Fahim</p>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <div id="login-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login</h2>
+            <input type="email" id="login-email" placeholder="Enter your email">
+            <button id="login-submit" class="btn-primary">Login</button>
+        </div>
+    </div>
+
+    <!-- Data -->
+    <script src="js/data/exercises.js"></script>
+    <script src="js/data/levels/a0.js"></script>
+    <script src="js/data/levels/a1.js"></script>
+    <script src="js/data/levels/a2.js"></script>
+    <script src="js/data/levels/b1.js"></script>
+    <script src="js/data/content.js"></script>
+
+    <!-- Services -->
+    <script src="js/services/storageService.js"></script>
+    <script src="js/services/authService.js"></script>
+
+    <!-- Components -->
+    <script src="js/components/quiz.js"></script>
+
+    <!-- Pages -->
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/levelMap.js"></script>
+    <script src="js/pages/lesson.js"></script>
+    <script src="js/pages/study.js"></script>
+    <script src="js/pages/admin.js"></script>
+
+    <!-- Main App -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>
